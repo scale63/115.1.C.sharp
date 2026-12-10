@@ -51,3 +51,4 @@ C:\Users\m303\Desktop\115.1.C.sharp\115-11-26\Tutorial 5-4\Friend File\Friend Fi
 C:\Users\m303\Desktop\115.1.C.sharp\115-11-26\Tutorial 5-4\Friend File\Friend File\obj\x86\Debug\Friend File.csproj.CoreCompileInputs.cache
 C:\Users\m303\Desktop\115.1.C.sharp\115-11-26\Tutorial 5-4\Friend File\Friend File\obj\x86\Debug\Friend File.exe
 C:\Users\m303\Desktop\115.1.C.sharp\115-11-26\Tutorial 5-4\Friend File\Friend File\obj\x86\Debug\Friend File.pdb
+C:\Users\m303\Desktop\115.1.C.sharp\115-11-26\Tutorial 5-4\Friend File\Friend File\obj\x86\Debug\Friend File.exe.config
